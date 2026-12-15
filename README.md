@@ -6,14 +6,13 @@ This template establishes Google Consent Mode v2 default states globally and per
 
 ## Install OptinStack on your Site
 
-We recommend installing OptinStack's two-tag snippet in your Site `<head>` **before** your Google Tag Manager container snippet so prior tracker blocking, Global Privacy Control (GPC) handling, and live Consent Mode updates run immediately:
+We recommend installing OptinStack's single-script snippet in your Site `<head>` **before** your Google Tag Manager container snippet so prior tracker blocking, Global Privacy Control (GPC) handling, and live Consent Mode updates run immediately:
 
 ```html
-<script src="https://api.optinstack.com/v1/cdn/bootstrap.js?projectId=YOUR_SITE_ID"></script>
-<script src="https://api.optinstack.com/v1/js/runtime/stable/optinstack.js" data-optinstack-site="YOUR_SITE_ID"></script>
+<script src="https://cdn.optinstack.com/runtime/YOUR_SITE_ID.js" referrerpolicy="strict-origin-when-cross-origin"></script>
 ```
 
-Copy the exact snippet (including installation verification proof and optional SRI version pinning) from your OptinStack dashboard under **Installation**.
+Copy the exact snippet (including installation verification proof and optional Enterprise SRI version pinning) from your OptinStack dashboard under **Installation**.
 
 ### Load OptinStack from Google Tag Manager instead
 
@@ -23,10 +22,10 @@ If you cannot edit your website's `<head>`, turn on **Load OptinStack from Googl
 
 ## Configure the Tag in GTM
 
-1. Import the **OptinStack** tag template from the GTM Community Template Gallery (or connect Google Tag Manager in your OptinStack dashboard to install and sync regional defaults automatically).
-2. Create a tag using the **OptinStack** template.
+1. Import the **OptinStack Consent Mode** tag template from the GTM Community Template Gallery (or connect Google Tag Manager in your OptinStack dashboard to install and sync regional defaults automatically).
+2. Create a tag using the **OptinStack Consent Mode** template.
 3. Attach the **Consent Initialization - All Pages** firing trigger.
-4. Configure **Wait for update** (recommended `500` ms), **Redact ads data**, **Enable URL passthrough**, and **Default Consent State** rows:
+4. Configure **Wait for update** (recommended `500` ms), **Redact ads data**, **Enable URL passthrough**, and **Default consent state** rows:
    - Leave **Region** blank (or enter `Global`) for the worldwide default.
    - Add regional override rows using comma-separated ISO-3166-1 country codes (`DE,FR`), ISO-3166-2 subdivisions (`US-CA,CA-QC`), or `EU`.
    - When linked in OptinStack, regional consent rules sync automatically to `regionSettings` while preserving your `waitForUpdate`, `adsDataRedaction`, `urlPassthrough`, triggers, and tag name.
