@@ -1,6 +1,8 @@
 homepage: "https://optinstack.com"
 documentation: "https://optinstack.com/community/articles/integrate-optinstack-with-google-tag-manager"
 versions:
+  - sha: 0c7fa1e52b19489d5fdab2b109fa05ee4f17a8d9
+    changeNotes: "Shortens the description to fit Google's 200-character limit."
   - sha: e2c5c5a86548e78731f2feaecd4f5aa677316fad
     changeNotes: "Adds a clearer name and description, a smaller icon, and loads OptinStack with a single script from cdn.optinstack.com."
   - sha: 653586b044edd33cea402fe87ecb99bd926594f0
