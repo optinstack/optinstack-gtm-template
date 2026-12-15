@@ -1,0 +1,5 @@
+homepage: "https://optinstack.com"
+documentation: "https://optinstack.com/docs/consent-mode"
+versions:
+  - sha: 653586b044edd33cea402fe87ecb99bd926594f0
+    changeNotes: "Initial release with Google Consent Mode v2 defaults, regional settings and an option to load OptinStack from Google Tag Manager."
