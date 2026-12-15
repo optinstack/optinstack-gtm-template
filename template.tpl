@@ -10,7 +10,7 @@ ___INFO___
 
 {
   "displayName": "OptinStack Consent Mode",
-  "description": "Set Google Consent Mode v2 defaults by region, so Google tags respect each visitor's privacy choices. Works with the OptinStack consent banner. Setup guide: https://optinstack.com/community/articles/integrate-optinstack-with-google-tag-manager",
+  "description": "Set Google Consent Mode v2 defaults by region. Works with the OptinStack consent banner. Guide: https://optinstack.com/community/articles/integrate-optinstack-with-google-tag-manager",
   "categories": [
     "TAG_MANAGEMENT",
     "PERSONALIZATION"
