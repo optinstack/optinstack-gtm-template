@@ -42,7 +42,7 @@ If you cannot edit your website's `<head>`, turn on **Load OptinStack from Googl
 
 ## Documentation
 
-See the full [Google Consent Mode v2 documentation](https://optinstack.com/docs/consent-mode) for GTM triggers, `dataLayer` events, and verification with Google Tag Assistant.
+Follow the [Google Tag Manager setup guide](https://optinstack.com/community/articles/integrate-optinstack-with-google-tag-manager) for step-by-step instructions. See the [Google Consent Mode v2 documentation](https://optinstack.com/docs/consent-mode) for signal mapping, `dataLayer` events, and verification with Google Tag Assistant.
 
 ## Support
 
