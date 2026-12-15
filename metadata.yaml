@@ -1,5 +1,7 @@
 homepage: "https://optinstack.com"
 documentation: "https://optinstack.com/community/articles/integrate-optinstack-with-google-tag-manager"
 versions:
+  - sha: e2c5c5a86548e78731f2feaecd4f5aa677316fad
+    changeNotes: "Adds a clearer name and description, a smaller icon, and loads OptinStack with a single script from cdn.optinstack.com."
   - sha: 653586b044edd33cea402fe87ecb99bd926594f0
     changeNotes: "Initial release with Google Consent Mode v2 defaults, regional settings and an option to load OptinStack from Google Tag Manager."
